@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Catatan: bounty ini "Four Words, One Room: The Line You Said Out Loud" (u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50) — satu baris maksimal 140 karakter, kalimat yang diucapkan langsung di ruangan dan langsung disesali, plus maksimal satu kalimat konteks. Entry dipilih lewat brainstorming: momen hari pertama kerja, CEO minta pendapat jujur, lalu speaker tanpa sadar menghina karya CEO itu sendiri di depan mukanya ("It reads like someone wrote it on the plane." — "He had."). Dikerjakan dengan skill brainstorming + make_fun_submission_preflight, entrypoint stdlib-only, panjang entry diverifikasi 102 karakter.
